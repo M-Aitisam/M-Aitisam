@@ -1,4 +1,4 @@
-<!-- 🌟 Animated and Modern GitHub Profile README by Muhammad Aitisam Ahmed 🌟 -->
+ <!-- 🌟 Animated and Modern GitHub Profile README by Muhammad Aitisam Ahmed 🌟 -->
 
 <h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2500&pause=1000&color=00C0A3&center=true&vCenter=true&width=650&lines=Hi+👋%2C+I'm+MUHAMMAD+AITISAM+AHMED;Full+Stack+Developer+💻;DevOps+Engineer+⚙️;Tech+Enthusiast+🚀;Welcome+to+my+GitHub!+🌟" alt="Typing Animation" />
@@ -26,6 +26,19 @@
 ### ⚡ Tech Stack & Tools
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,cs,dotnet,js,html,css,tailwind,bootstrap,python,nodejs,express,mongodb,mysql,sqlserver,aws,azure,docker,kubernetes,jenkins,linux,git,github,vscode,postman,figma,bash&perline=10" />
+</p>
+
+---
+
+### 🚀 DevOps & Cloud Progress
+<p align="center">
+  <img src="https://github.com/DenverCoder1/github-readme-streak-stats/raw/main/images/horizontal-divider-gradient.svg" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CI/CD-Jenkins%20%7C%20GitHub%20Actions-blue?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Containerization-Docker%20%7C%20Kubernetes-informational?style=for-the-badge&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloud-AWS%20%7C%20Azure-yellow?style=for-the-badge&logo=amazonaws&logoColor=white" />
 </p>
 
 ---
@@ -110,3 +123,4 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=2000&pause=1000&color=00C0A3&center=true&vCenter=true&width=600&lines=Keep+Learning...;Keep+Building...;Keep+Innovating...;🚀" alt="Typing Animation" />
 </p>
+
