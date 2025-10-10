@@ -1,0 +1,36 @@
+name: 🪄 Auto Update Productivity Bars
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # runs every day at midnight UTC
+  workflow_dispatch: # allow manual runs
+
+jobs:
+  update-bars:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Generate random productivity bars
+        run: |
+          mkdir -p assets
+
+          gen_bar () {
+            TITLE=$1
+            COLOR=$2
+            VALUE=$((RANDOM % 41 + 60)) # random between 60–100
+            curl -s "https://progress-bar.dev/${VALUE}/?title=${TITLE}&width=400&color=${COLOR}&suffix=%25" -o "assets/${3}.svg"
+          }
+
+          gen_bar "Coding Energy" "00C0A3" "coding_energy"
+          gen_bar "DevOps Automation" "F76C6C" "devops_automation"
+          gen_bar "Learning Enthusiasm" "FFD93D" "learning_enthusiasm"
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg
+          git commit -m "🔄 Update random productivity bars" || echo "No changes to commit"
+          git push
