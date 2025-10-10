@@ -78,11 +78,11 @@
 
 #### 🚀 Productivity Bar 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/coding_energy.svg" alt="Coding Energy" />
+  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/coding_energy.svg" alt="Coding Energy - 64%
   <br/>
-  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/devops_automation.svg" alt="DevOps Automation" />
+  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/devops_automation.svg" alt="DevOps Automation - 97%
   <br/>
-  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/learning_enthusiasm.svg" alt="Learning Enthusiasm" />
+  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/learning_enthusiasm.svg" alt="Learning Enthusiasm - 96%
 </p>
 
 
