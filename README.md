@@ -1,4 +1,4 @@
-i  want give me perfect all  with  add learning bar perfectly ok <!-- 🌟 Animated and Modern GitHub Profile README by Muhammad Aitisam Ahmed 🌟 -->
+<!-- 🌟 Animated and Modern GitHub Profile README by Muhammad Aitisam Ahmed 🌟 -->
 
 <h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2500&pause=1000&color=00C0A3&center=true&vCenter=true&width=650&lines=Hi+👋%2C+I'm+MUHAMMAD+AITISAM+AHMED;Full+Stack+Developer+💻;DevOps+Engineer+⚙️;Tech+Enthusiast+🚀;Welcome+to+my+GitHub!+🌟" alt="Typing Animation" />
