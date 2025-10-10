@@ -44,9 +44,9 @@
 ---
 
 ### 🧠 Learning Progress
-🧠 Learning Progress:  ███████░░░░ 70%
-🚀 DevOps Skills:      ██████░░░░░ 60%
-💻 Full Stack Skills:  █████████░░ 85%
+- 🧠 Learning Progress:  ███████░░░░ 70%
+- 🚀 DevOps Skills:      ██████░░░░░ 60%
+- 💻 Full Stack Skills:  █████████░░ 85%
 
 ---
 
