@@ -1,4 +1,4 @@
- <!-- 🌟 Animated and Modern GitHub Profile README by Muhammad Aitisam Ahmed 🌟 -->
+i  want give me perfect all  with  add learning bar perfectly ok <!-- 🌟 Animated and Modern GitHub Profile README by Muhammad Aitisam Ahmed 🌟 -->
 
 <h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2500&pause=1000&color=00C0A3&center=true&vCenter=true&width=650&lines=Hi+👋%2C+I'm+MUHAMMAD+AITISAM+AHMED;Full+Stack+Developer+💻;DevOps+Engineer+⚙️;Tech+Enthusiast+🚀;Welcome+to+my+GitHub!+🌟" alt="Typing Animation" />
@@ -43,13 +43,13 @@
 
 ---
 
-#### 🚀 Productivity Bar 
+### 🧠 Learning Progress (Animated)
+
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/coding_energy.svg" alt="Coding Energy" />
-  <br/>
-  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/devops_automation.svg" alt="DevOps Automation" />
-  <br/>
-  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/learning_enthusiasm.svg" alt="Learning Enthusiasm" />
+  <img src="https://img.shields.io/badge/🚀_Full_Stack_Development-85%25-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/⚙️_DevOps_Engineering-70%25-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/☁️_Cloud_Mastery-60%25-yellow?style=for-the-badge" />
 </p>
 
 
@@ -76,14 +76,15 @@
   <img src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif" width="500" />
 </p>
 
-#### 🚀 Productivity Bar
+#### 🚀 Productivity Bar 
 <p align="center">
-  <img src="https://progress-bar.dev/85/?title=Coding+Energy&width=400&color=00C0A3&suffix=%25" alt="Coding Energy" />
+  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/coding_energy.svg" alt="Coding Energy" />
   <br/>
-  <img src="https://progress-bar.dev/75/?title=DevOps+Automation&width=400&color=F76C6C&suffix=%25" alt="DevOps Automation" />
+  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/devops_automation.svg" alt="DevOps Automation" />
   <br/>
-  <img src="https://progress-bar.dev/90/?title=Learning+Enthusiasm&width=400&color=FFD93D&suffix=%25" alt="Learning Enthusiasm" />
+  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/learning_enthusiasm.svg" alt="Learning Enthusiasm" />
 </p>
+
 
 ---
 
