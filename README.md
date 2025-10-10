@@ -30,23 +30,27 @@
 
 ---
 
-### 🚀 DevOps & Cloud Progress
+### 🧠 Learning Progress (Animated)
 <p align="center">
   <img src="https://github.com/DenverCoder1/github-readme-streak-stats/raw/main/images/horizontal-divider-gradient.svg" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CI/CD-Jenkins%20%7C%20GitHub%20Actions-blue?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Containerization-Docker%20%7C%20Kubernetes-informational?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloud-AWS%20%7C%20Azure-yellow?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/🚀_Full_Stack_Development-85%25-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/⚙️_DevOps_Engineering-70%25-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/☁️_Cloud_Mastery-60%25-yellow?style=for-the-badge" />
 </p>
 
----
+<p align="center">
+  <img src="https://progress-bar.dev/85/?title=Full+Stack+Mastery&width=400&color=00C0A3" />
+  <img src="https://progress-bar.dev/70/?title=DevOps+Engineering&width=400&color=F76C6C" />
+  <img src="https://progress-bar.dev/60/?title=Cloud+Computing&width=400&color=FFD93D" />
+  <img src="https://progress-bar.dev/95/?title=Continuous+Learning&width=400&color=9B59B6" />
+</p>
 
-### 🧠 Learning Progress
-- 🧠 Learning Progress:  ███████░░░░ 70%
-- 🚀 DevOps Skills:      ██████░░░░░ 60%
-- 💻 Full Stack Skills:  █████████░░ 85%
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=2500&pause=1000&color=00C0A3&center=true&vCenter=true&width=500&lines=📈+Learning+never+stops...;🚀+Growing+as+a+Developer...;💡+Mastering+new+skills+every+day!" />
+</p>
 
 ---
 
