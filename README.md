@@ -44,10 +44,9 @@
 ---
 
 ### 🧠 Learning Progress
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=m-aitisam&repo=devops-learning&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=m-aitisam&repo=fullstack-projects&theme=tokyonight" />
-</p>
+🧠 Learning Progress:  ███████░░░░ 70%
+🚀 DevOps Skills:      ██████░░░░░ 60%
+💻 Full Stack Skills:  █████████░░ 85%
 
 ---
 
