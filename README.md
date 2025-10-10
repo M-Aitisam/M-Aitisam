@@ -43,14 +43,15 @@
 
 ---
 
-### 🧠 Learning Progress (Animated)
-
-
+#### 🚀 Productivity Bar 
 <p align="center">
-  <img src="https://img.shields.io/badge/🚀_Full_Stack_Development-85%25-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/⚙️_DevOps_Engineering-70%25-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/☁️_Cloud_Mastery-60%25-yellow?style=for-the-badge" />
+  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/coding_energy.svg" alt="Coding Energy" />
+  <br/>
+  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/devops_automation.svg" alt="DevOps Automation" />
+  <br/>
+  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/learning_enthusiasm.svg" alt="Learning Enthusiasm" />
 </p>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=2500&pause=1000&color=00C0A3&center=true&vCenter=true&width=500&lines=📈+Learning+never+stops...;🚀+Growing+as+a+Developer...;💡+Mastering+new+skills+every+day!" />
