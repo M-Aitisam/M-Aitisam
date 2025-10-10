@@ -76,17 +76,6 @@
   <img src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif" width="500" />
 </p>
 
-#### 🚀 Productivity Bar  
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/coding_energy.svg" alt="Coding Energy - 91%
-  <br/>
-  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/devops_automation.svg" alt="DevOps Automation - 26%
-  <br/>
-  <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/main/assets/learning_enthusiasm.svg" alt="Learning Enthusiasm - 19%
-</p>
-
-
 ---
 
 ### 🤝 Connect With Me
