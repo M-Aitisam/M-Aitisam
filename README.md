@@ -1,36 +1,109 @@
-<h1 align="center">Hi 👋, I'm MUHAMMAD AITISAM AHMED</h1>
-<h3 align="center">A passionate Full Stack Developer</h3>
+<!-- 🌟 Animated and Modern GitHub Profile README by Muhammad Aitisam Ahmed 🌟 -->
 
-<img align="right" alt="coding" width="350" src="https://camo.githubusercontent.com/4d9f5ecceb711eec6e2018f38a5677dc657c9738d4a65ba3b928c41c0a45b439/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=m-aitisam&label=Profile%20views&color=0e75b6&style=flat" alt="m-aitisam" /> </p>
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2500&pause=1000&color=00C0A3&center=true&vCenter=true&width=650&lines=Hi+👋%2C+I'm+MUHAMMAD+AITISAM+AHMED;Full+Stack+Developer+💻;DevOps+Engineer+⚙️;Tech+Enthusiast+🚀;Welcome+to+my+GitHub!+🌟" alt="Typing Animation" />
+</h1>
 
-- 🌟 Welcome to my GitHub 🙌
+<img align="right" alt="coding" width="400" src="https://i.pinimg.com/originals/e4/26/9b/e4269b6b3d9a9a8273f4a79b9d8c8a8a.gif">
 
-
-- Join me as we navigate the ever-evolving landscape of technology.
-
-- 📄 Know about my experiences [https://www.linkedin.com/in/aitisam-ahmed-9395b62a0/](https://www.linkedin.com/in/aitisam-ahmed-9395b62a0/)
-
-- 💡 If you need help or guidance [I'm here to provide the support and services you need! 🚀]
-
-
-- 💬 Ask me about **React ,C# , Asp.Net , Sql Server,**
-
-- 📫 How to reach me **aitisamahmed24@gmail.com**
-- 🌟 Here is my Portfolio **https://aitisam-portfolio.netlify.app/**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/aitisam-ahmed" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aitisam-ahmed" height="30" width="40" /></a>
-<a href="https://fb.com/aitisam24" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="aitisam24" height="30" width="40" /></a>
-<a href="https://instagram.com/aitisam24" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aitisam24" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=m-aitisam&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="m-aitisam" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=m-aitisam&show_icons=true&locale=en&layout=compact" alt="m-aitisam" /></p>
+### 💫 About Me:
+- 🌟 **Passionate Full Stack Developer & DevOps Engineer**  
+- 💻 I love building scalable web apps and automating deployments  
+- 🧠 Always learning new technologies to improve performance & reliability  
+- 🌐 **Portfolio:** [aitisam-portfolio.netlify.app](https://aitisam-portfolio.netlify.app)  
+- 💬 Ask me about **React, C#, ASP.NET, SQL Server, Docker, AWS, Kubernetes**  
+- 📫 Reach me at: **aitisamahmed24@gmail.com**  
+- 🔗 **LinkedIn:** [Muhammad Aitisam Ahmed](https://www.linkedin.com/in/aitisam-ahmed-9395b62a0/)  
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=m-aitisam&show_icons=true&locale=en" alt="m-aitisam" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=m-aitisam&" alt="m-aitisam" /></p>
+### ⚡ Tech Stack & Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,cs,dotnet,js,html,css,tailwind,bootstrap,python,nodejs,express,mongodb,mysql,sqlserver,aws,azure,docker,kubernetes,jenkins,linux,git,github,vscode,postman,figma,bash&perline=10" />
+</p>
+
+---
+
+### 🚀 DevOps & Cloud Progress
+<p align="center">
+  <img src="https://github.com/DenverCoder1/github-readme-streak-stats/raw/main/images/horizontal-divider-gradient.svg" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CI/CD-Jenkins%20%7C%20GitHub%20Actions-blue?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Containerization-Docker%20%7C%20Kubernetes-informational?style=for-the-badge&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloud-AWS%20%7C%20Azure-yellow?style=for-the-badge&logo=amazonaws&logoColor=white" />
+</p>
+
+---
+
+### 🧠 Learning Progress
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=m-aitisam&repo=devops-learning&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=m-aitisam&repo=fullstack-projects&theme=tokyonight" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=m-aitisam&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=m-aitisam&theme=tokyonight&hide_border=true" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=m-aitisam&layout=compact&theme=tokyonight&hide_border=true" width="45%"/>
+</p>
+
+---
+
+### 🎯 Fun Animations
+
+#### 👨‍💻 Coding Vibes
+<p align="center">
+  <img src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif" width="500" />
+</p>
+
+#### 🚀 Productivity Bar
+<p align="center">
+  <img src="https://progress-bar.dev/85/?title=Coding+Energy&width=300&color=00C0A3" />
+  <img src="https://progress-bar.dev/75/?title=DevOps+Automation&width=300&color=F76C6C" />
+  <img src="https://progress-bar.dev/90/?title=Learning+Enthusiasm&width=300&color=FFD93D" />
+</p>
+
+---
+
+### 🤝 Connect With Me
+<p align="center">
+  <a href="https://linkedin.com/in/aitisam-ahmed" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge" /></a>
+  <a href="https://fb.com/aitisam24" target="blank"><img src="https://img.shields.io/badge/Facebook-1877F2?logo=facebook&logoColor=white&style=for-the-badge" /></a>
+  <a href="https://instagram.com/aitisam24" target="blank"><img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white&style=for-the-badge" /></a>
+</p>
+
+---
+
+### 🧩 Random Dev Quote
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+</p>
+
+---
+
+### 🐍 GitHub Contribution Animation
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="snake animation" />
+</p>
+
+---
+
+<h3 align="center">✨ Thanks for visiting my profile ✨</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=2000&pause=1000&color=00C0A3&center=true&vCenter=true&width=600&lines=Keep+Learning...;Keep+Building...;Keep+Innovating...;🚀" alt="Typing Animation" />
+</p>
