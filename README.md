@@ -30,9 +30,7 @@
 ---
 
 ### 🚀 DevOps & Cloud Progress
-<p align="center">
-  <img src="https://github.com/DenverCoder1/github-readme-streak-stats/raw/main/images/horizontal-divider-gradient.svg" width="100%" />
-</p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/CI/CD-Jenkins%20%7C%20GitHub%20Actions-blue?style=for-the-badge&logo=githubactions&logoColor=white" />
