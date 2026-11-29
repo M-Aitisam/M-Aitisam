@@ -16,7 +16,6 @@
 - 🌟 **Passionate Full Stack Developer & DevOps Engineer**  
 - 💻 I love building scalable web apps and automating deployments  
 - 🧠 Always learning new technologies to improve performance & reliability  
-- 🌐 **Portfolio:** [aitisam-portfolio.netlify.app](https://aitisam-portfolio.netlify.app)  
 - 💬 Ask me about **React, C#, ASP.NET, SQL Server, Docker, AWS, Kubernetes**  
 - 📫 Reach me at: **aitisamahmed24@gmail.com**  
 - 🔗 **LinkedIn:** [Muhammad Aitisam Ahmed](https://www.linkedin.com/in/aitisam-ahmed-9395b62a0/)  
