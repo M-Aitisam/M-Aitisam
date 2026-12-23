@@ -1,3 +1,4 @@
+
 <img src="assets/hero.svg" width="100%" alt="Muhammad Aitisam Ahmed: DevSecOps, Cloud and AI Engineer" />
 
 <p align="center">
@@ -20,12 +21,10 @@
 ## Featured systems
 
 <p align="center">
-  
-<a href="https://github.com/M-Aitisam/GeoVision-IBCP-SCADA-"><img src="assets/geo.svg" width="49%" alt="GeoVision AI: In progress. Satellite data acquisition works" />
+<a href="https://github.com/M-Aitisam/GeoVision-IBCP-SCADA-"><img src="assets/geo.svg" width="49%" alt="GeoVision AI: In progress. Satellite data acquisition works" /></a>
 <a href="https://github.com/M-Aitisam/FULL_STACK_CHAT_HUB"><img src="assets/chat.svg" width="49%" alt="Chat Hub: Real-time chat with a Jenkins pipeline" /></a>
 <a href="https://github.com/M-Aitisam/Predictive_Maintainance_MLOPS"><img src="assets/predict.svg" width="49%" alt="Predictive Maintenance: Equipment failure prediction from sensor data" /></a>
 <a href="https://github.com/M-Aitisam/Terra-2tier"><img src="assets/terra.svg" width="49%" alt="Terraform two-tier AWS: AWS network and database as code" /></a>
-</a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -46,6 +45,7 @@ Exploring: Trivy, Prometheus, Grafana, LLM integration, agentic AI.
 
 ## Signal
 
+<<<<<<< HEAD
 <img src="assets/streak.svg" width="100%" alt="Contribution totals and streaks" />
 
 ### Contributions by year
@@ -56,6 +56,11 @@ Exploring: Trivy, Prometheus, Grafana, LLM integration, agentic AI.
 <img src="assets/heatmap-2023.svg" width="100%" alt="2023 contribution heatmap" />
 
 <picture>
+=======
+<p align="center"><img src="https://streak-stats.demolab.com?user=M-Aitisam&background=080808&ring=FF1744&fire=DC143C&currStreakNum=F5F5F5&sideNums=F5F5F5&currStreakLabel=FF1744&sideLabels=C0C0C0&dates=C0C0C0&hide_border=true" alt="Contribution streak" /></p>
+
+<picture>
+>>>>>>> bb5cd8758d880a73f28d7532d87773f3d8604696
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/output/snake.svg" width="100%" alt="Contribution snake" />
 </picture>
