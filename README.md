@@ -21,10 +21,10 @@
 ## Featured systems
 
 <p align="center">
+<a href="https://github.com/M-Aitisam/GeoVision-IBCP-SCADA-"><img src="assets/geo.svg" width="49%" alt="GeoVision AI: In progress. Satellite data acquisition works" /></a>
 <a href="https://github.com/M-Aitisam/FULL_STACK_CHAT_HUB"><img src="assets/chat.svg" width="49%" alt="Chat Hub: Real-time chat with a Jenkins pipeline" /></a>
 <a href="https://github.com/M-Aitisam/Predictive_Maintainance_MLOPS"><img src="assets/predict.svg" width="49%" alt="Predictive Maintenance: Equipment failure prediction from sensor data" /></a>
 <a href="https://github.com/M-Aitisam/Terra-2tier"><img src="assets/terra.svg" width="49%" alt="Terraform two-tier AWS: AWS network and database as code" /></a>
-<a href="https://github.com/M-Aitisam/GeoVision-IBCP-SCADA-"><img src="assets/geo.svg" width="49%" alt="GeoVision AI: In progress. Satellite data acquisition works" /></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
