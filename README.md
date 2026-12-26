@@ -46,6 +46,7 @@ Exploring: Trivy, Prometheus, Grafana, LLM integration, agentic AI.
 
 ## Signal
 
+<<<<<<< HEAD
 <img src="assets/streak.svg" width="100%" alt="Contribution totals and streaks" />
 
 ### Contributions by year
@@ -55,11 +56,11 @@ Exploring: Trivy, Prometheus, Grafana, LLM integration, agentic AI.
 <img src="assets/heatmap-2024.svg" width="100%" alt="2024 contribution heatmap" />
 
 <picture>
-
+=======
 <p align="center"><img src="https://streak-stats.demolab.com?user=M-Aitisam&background=080808&ring=FF1744&fire=DC143C&currStreakNum=F5F5F5&sideNums=F5F5F5&currStreakLabel=FF1744&sideLabels=C0C0C0&dates=C0C0C0&hide_border=true" alt="Contribution streak" /></p>
 
 <picture>
-
+>>>>>>> bb5cd8758d880a73f28d7532d87773f3d8604696
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/M-Aitisam/M-Aitisam/output/snake.svg" width="100%" alt="Contribution snake" />
 </picture>
