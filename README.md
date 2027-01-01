@@ -51,6 +51,7 @@ Exploring: Trivy, Prometheus, Grafana, LLM integration, agentic AI.
 
 ### Contributions by year
 
+<img src="assets/heatmap-2027.svg" width="100%" alt="2027 contribution heatmap" />
 <img src="assets/heatmap-2026.svg" width="100%" alt="2026 contribution heatmap" />
 <img src="assets/heatmap-2025.svg" width="100%" alt="2025 contribution heatmap" />
 <img src="assets/heatmap-2024.svg" width="100%" alt="2024 contribution heatmap" />
